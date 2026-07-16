@@ -1,60 +1,132 @@
-\# Campus Placement Prediction System
+# 🎓 Campus Placement Prediction System
 
+A Machine Learning-based Campus Placement Prediction System developed using **Python**, **Tkinter**, and **Random Forest Classifier**. This application predicts whether a student is likely to be placed based on academic performance, specialization, work experience, and placement test score.
 
+---
 
-\## Description
+## 📌 Features
 
-A Machine Learning based Campus Placement Prediction System developed using Python, Tkinter and Random Forest.
+- Predicts campus placement status (Placed / Not Placed)
+- Machine Learning model using Random Forest
+- Interactive GUI built with Tkinter
+- Displays placement probability
+- Academic performance visualization
+- Skill distribution chart
+- User-friendly interface
 
+---
 
+## 🛠️ Technologies Used
 
-\## Features
+- Python
+- Tkinter
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Pillow
 
-\- Predicts student placement
+---
 
-\- GUI using Tkinter
+## 📊 Input Parameters
 
-\- Academic performance graphs
+The system takes the following inputs:
 
-\- Skill analysis
+- Student Name
+- SSLC Percentage
+- PUC Percentage
+- Degree Percentage
+- Placement Test Score
+- Coding Skill
+- Communication Skill
+- Aptitude Skill
+- Specialization
+- Work Experience
 
-\- Random Forest Model
+---
 
+## 📈 Output
 
+The application predicts:
 
-\## Technologies
+- Placement Status
+- Placement Probability
+- Placement Chance
+- Best Machine Learning Model Used
+- Model Accuracy
+- Performance Charts
 
-\- Python
+---
 
-\- Tkinter
+## 🤖 Machine Learning Model
 
-\- Pandas
+- Algorithm: Random Forest Classifier
+- Dataset: Sample dataset created for prediction
+- Train-Test Split: 80% Training, 20% Testing
 
-\- NumPy
+---
 
-\- Scikit-learn
+## 🚀 How to Run
 
-\- Matplotlib
+### Clone the repository
 
-\- Pillow
+```bash
+git clone https://github.com/akankshack/Campus-Placement-Prediction.git
+```
 
+### Navigate to the project folder
 
+```bash
+cd Campus-Placement-Prediction
+```
 
-\## Run
+### Install the required libraries
 
-
-
-Install dependencies:
-
-
-
+```bash
 pip install -r requirements.txt
+```
 
+### Run the application
 
-
-Run:
-
-
-
+```bash
 python main.py
+```
 
+---
+
+## 📁 Project Structure
+
+```
+Campus-Placement-Prediction
+│
+├── main.py
+├── README.md
+├── requirements.txt
+├── .gitignore
+└── background.jpg (optional)
+```
+
+---
+
+## 🎯 Future Enhancements
+
+- Use a real campus placement dataset
+- Add database integration
+- Improve prediction accuracy
+- User authentication
+- Export prediction reports as PDF
+- Deploy as a web application
+
+---
+
+## 👩‍💻 Author
+
+**Akanksha C**
+
+Computer Science Engineering Student
+
+GitHub: https://github.com/akankshack
+
+---
+
+## ⭐ If you found this project useful, consider giving it a star!
